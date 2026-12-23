@@ -1,0 +1,150 @@
+body {
+    font-family: Calibri, Carlito, sans-serif;
+    font-size: 16px;
+    color: #000;
+}
+
+[hidden] {
+    display: none !important;
+}
+#form_container, #form_edit_container {
+    box-sizing: border-box;
+    height: 54px;
+    line-height: 52px;
+    padding: 0 10px;
+    border: 1px solid #ddd;
+    white-space: nowrap;
+}
+
+.form_group {
+    display: inline-block;
+}
+
+.form_label {
+    font-weight: bold;
+}
+.form_field {
+    box-sizing: border-box;
+    width: 177px;
+    height: 31px;
+    padding: 1px 3px;
+    border: 1px solid #767676;
+    border-radius: 2px;
+    font-family: Arial, "Liberation Sans", Helvetica, sans-serif;
+    font-size: 13.333px;
+    vertical-align: middle;
+}
+
+.btn-add, .btn-actualiser, .btn-del, .btn-console {
+    height: 32px;
+    padding: 0 6px;
+    border: 0px;
+    color: white;
+    font-family: Arial, "Liberation Sans", Helvetica, sans-serif;
+    font-size: 13.333px;
+    font-weight: bold;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.btn-add {
+    background-color: #05b505;
+}
+
+.btn-actualiser {
+    background-color: black;
+}
+
+.btn-del {
+    background-color: red;
+    margin-left: 8px;
+}
+
+.btn-console {
+    background-color: #b8860b;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    height: 38px;
+    border: 1px solid #ddd;
+    background-color: #017eba;
+    color: white;
+    font-size: 17px;
+    text-align: center;
+}
+
+td {
+    height: 37px;
+    padding: 0 10px;
+    border: 1px solid #ddd;
+}
+
+.col_number {
+    width: 10%;
+    text-align: center;
+}
+
+.col_text {
+    width: 35%;
+    text-align: left;
+}
+
+.col_chkbox {
+    width: 10%;
+    text-align: center;
+}
+
+th.col_number, th.col_text, th.col_chkbox, th.col_edit {
+    text-align: center;
+}
+td button {
+    height: 30px;
+    padding: 0 6px;
+    border: 0px;
+    background-color: #ededed;
+    color: #777;
+    font-family: Arial, "Liberation Sans", Helvetica, sans-serif;
+    font-size: 13.333px;
+    cursor: pointer;
+}
+
+#summary {
+    box-sizing: border-box;
+    height: 36px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    border-top: 0px;
+    background-color: #efefef;
+    color: #303030;
+}
+
+#summary p {
+    float: left;
+    box-sizing: border-box;
+    margin: 0;
+    line-height: 34px;
+}
+
+#p1 {
+    width: 75%;
+    padding-left: 10px;
+}
+
+#p3 {
+    width: 25%;
+}
+
+#container_btn {
+    box-sizing: border-box;
+    height: 60px;
+    line-height: 58px;
+    padding-right: 15px;
+    border: 1px solid #ddd;
+    border-top: 0px;
+    text-align: right;
+}
