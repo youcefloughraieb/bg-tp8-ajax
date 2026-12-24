@@ -1,12 +1,6 @@
-# Exo 6 - app.py : service Web REST (CRUD sur la table PERSON) + route / qui sert la page
 # Règles REST du cours (slides 120 à 123) :
-#   - routes au pluriel, avec <id> pour cibler une ligne
-#   - méthodes HTTP : GET / POST / PUT / DELETE
-#   - codes de réponse : 200 / 201 / 200 / 204
-#   - préfixe /api pour séparer les données brutes des pages Web
-from flask import Flask, request, jsonify, make_response, render_template
-from flask_mysqldb import MySQL   # pip install flask-mysqldb
-
+rom flask import Flask, request, jsonify, make_response, render_template
+from flask_mysqldb import MySQL   
 app = Flask(__name__)
 
 # connexion à MySQL (à adapter à la machine)
