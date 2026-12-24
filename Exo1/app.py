@@ -1,4 +1,3 @@
-# Exo 1 - app.py : application multi-pages (sans AJAX), la liste est affichée sur une nouvelle page
 from flask import Flask, render_template
 
 app = Flask(__name__)
