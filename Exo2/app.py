@@ -1,4 +1,3 @@
-# Exo 2 - app.py : la route /getData retourne du JSON (au lieu d'une page)
 import json
 from flask import Flask, render_template
 
